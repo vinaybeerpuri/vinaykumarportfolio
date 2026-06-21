@@ -5,6 +5,7 @@ import {
   Code2, Database, Server, Cloud, Wrench, Brain, GraduationCap,
   Briefcase, Award, Send, MapPin, Sparkles, Cpu, Layers, FileText,
 } from "lucide-react";
+import { ChatBot } from "@/components/ChatBot";
 
 export const Route = createFileRoute("/")({
   head: () => ({
