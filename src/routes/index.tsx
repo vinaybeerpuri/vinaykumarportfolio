@@ -155,6 +155,7 @@ function Portfolio() {
         <Contact />
         <Footer />
       </main>
+      <ChatBot />
     </div>
   );
 }
