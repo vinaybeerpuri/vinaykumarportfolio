@@ -5,6 +5,7 @@ import {
   Code2, Database, Server, Cloud, Wrench, Brain, GraduationCap,
   Briefcase, Award, Send, MapPin, Sparkles, Cpu, Layers, FileText,
 } from "lucide-react";
+import { ChatBot } from "@/components/ChatBot";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -92,15 +93,6 @@ const PROJECTS = [
     accent: "from-lime-500/40 via-emerald-500/30 to-teal-500/40",
     repo: "https://github.com/vinaybeerpuri",
   },
-  {
-    title: "Operating System Projects",
-    subtitle: "Banker's, Deadlock, Philosophers, Free Space",
-    description: "Classic OS algorithm implementations exploring concurrency and resource management.",
-    tech: ["C", "OS Concepts"],
-    features: ["Banker's Algorithm", "Deadlock Detection", "Dining Philosophers", "Free Space Mgmt"],
-    accent: "from-indigo-500/40 via-violet-500/30 to-purple-500/40",
-    repo: "https://github.com/vinaybeerpuri",
-  },
 ];
 
 const ALL_TECH = Array.from(new Set(PROJECTS.flatMap((p) => p.tech)));
@@ -163,6 +155,7 @@ function Portfolio() {
         <Contact />
         <Footer />
       </main>
+      <ChatBot />
     </div>
   );
 }
